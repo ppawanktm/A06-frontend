@@ -4,7 +4,7 @@ export default function Banner() {
   return (
     <div className="w-full relative h-[450px]">
       <img 
-        src="/img/cover.jpg" 
+        src="/img/banner.jpg" 
         alt="Banner Background" 
         className="absolute inset-0 w-full h-full object-cover z-0"
       />
